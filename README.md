@@ -28,11 +28,11 @@ Effectiveness was evaluated using Entity Recall, Exact Match and Soft Exact Matc
 
 ## 4. Setup
 Repository Structure:
-src/: modified Python implementation and evaluation code.
-scripts/phase1/: SLURM jobs for baseline reproduction.
-scripts/phase2_validation/: SLURM jobs for baseline and A-F validation.
-scripts/phase2_test/: SLURM jobs for D, E and F test evaluation.
-scripts/analysis/: Python scripts for efficiency analysis and statistical significance testing.
-results/: CSV files containing the main experimental analysis results.
+- src/: modified Python implementation and evaluation code.
+- scripts/phase1/: SLURM jobs for baseline reproduction.
+- scripts/phase2_validation/: SLURM jobs for baseline and A-F validation.
+- scripts/phase2_test/: SLURM jobs for D, E and F test evaluation.
+- scripts/analysis/: Python scripts for efficiency analysis and statistical significance testing.
+- results/: CSV files containing the main experimental analysis results.
 
 The original codebases, datasets, and pretrained models are not included in this repository and must be downloaded separately.
