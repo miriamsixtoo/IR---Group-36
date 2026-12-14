@@ -2,6 +2,7 @@
 Reproduction of Total Recall QA baselines and novelty aware query diversification for Search-o1
 ## Authors
 Youri Joosten
+
 Míriam Sixto Sala
 
 ## 1. Project Overview
